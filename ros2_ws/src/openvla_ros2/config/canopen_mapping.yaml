@@ -1,0 +1,11 @@
+nodes:
+  J1: {node_id: 1}
+  J2: {node_id: 2}
+  J3: {node_id: 3}
+  J4: {node_id: 4}
+  J5: {node_id: 5}
+  J6: {node_id: 6}
+  GRIP: {node_id: 7}
+cmd_id:
+  ee_delta: 0x30
+  gripper: 0x31

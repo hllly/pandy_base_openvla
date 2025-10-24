@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>openvla_ros2</name>
+  <version>0.3.0</version>
+  <description>ROS2 binding to run OpenVLA policies on a 6-DOF arm with RGB-D (D405), with CANopen/safety integration and robot limits.</description>
+  <maintainer email="1757853547@qq.com">hll</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>trajectory_msgs</exec_depend>
+  <exec_depend>control_msgs</exec_depend>
+  <exec_depend>tf_transformations</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>image_transport</exec_depend>
+  <exec_depend>message_filters</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+</package>

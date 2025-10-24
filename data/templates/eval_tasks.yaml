@@ -1,0 +1,16 @@
+tasks:
+  - id: put_tomato_on_cuttingboard
+    instruction: 西红柿放到砧板上
+    success_criteria:
+      - "西红柿在砧板上"
+      - "西红柿无掉落，大致位于砧板中间"
+  - id: pour_rice_in_redladle_into_ricecooker
+    instruction: 把红色水瓢中的大米倒进电饭锅
+    success_criteria:
+      - "米位于电饭锅内"
+      - "水瓢复位"
+      - "台面没有大量米粒散落"
+  - id: hang_knife_on_kniferack
+    instruction: 把菜刀挂到刀架上
+    success_criteria:
+      - "菜刀在刀架上并且很稳"

@@ -1,0 +1,49 @@
+robot:
+  standard: ISO_9409_1_50_4_M6
+  base_frame: base_link
+  ee_frame: tool0
+  tcp:
+    pose_flange_to_tcp:
+      x_m: 0.000
+      y_m: 0.000
+      z_m: 0.120
+      roll_deg: 0.0
+      pitch_deg: 0.0
+      yaw_deg: 0.0
+    mass_kg: 0.30
+    com_flange_xyz_m: [0.000, 0.000, 0.060]
+  joint:
+    names: [J1, J2, J3, J4, J5, J6]
+    limits:
+      - {name: J1, min_deg: -360, max_deg: 360, max_vel_deg_s: 180, soft_margin_deg: 5}
+      - {name: J2, min_deg: -180, max_deg: 180, max_vel_deg_s: 150, soft_margin_deg: 5}
+      - {name: J3, min_deg: -180, max_deg: 180, max_vel_deg_s: 150, soft_margin_deg: 5}
+      - {name: J4, min_deg: -360, max_deg: 360, max_vel_deg_s: 300, soft_margin_deg: 5}
+      - {name: J5, min_deg: -360, max_deg: 360, max_vel_deg_s: 300, soft_margin_deg: 5}
+      - {name: J6, min_deg: -360, max_deg: 360, max_vel_deg_s: 360, soft_margin_deg: 5}
+  workspace:
+    aabb_base_m:
+      xmin: -0.60
+      xmax:  0.60
+      ymin: -0.60
+      ymax:  0.60
+      zmin:  0.05
+      zmax:  0.85
+    keepouts:
+      - id: table_edge
+        aabb: {xmin: 0.60, xmax: 0.80, ymin: -0.80, ymax: 0.80, zmin: 0.00, zmax: 0.20}
+    softzone_thickness_m: 0.05
+    speed_scale_near_softzone: 0.30
+    approach_z_clearance_m: 0.03
+  speed_limits:
+    ee_max_lin_m_s: 0.20
+    ee_max_ang_deg_s: 45.0
+    gripper_max_unit_s: 1.0
+  accel_limits:
+    ee_max_lin_m_s2: 0.50
+    ee_max_ang_deg_s2: 180.0
+  safety:
+    force_limit_n: 35.0
+    torque_limit_nm: 3.0
+    max_payload_kg: 1.0
+    estop_topic: /safety/estop
